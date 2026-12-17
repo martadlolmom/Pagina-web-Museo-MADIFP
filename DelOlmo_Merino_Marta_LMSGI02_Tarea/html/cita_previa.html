@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Cita Previa - MadiFP</title>
+<link rel="stylesheet" href="../css/cita_previa.css">
+<!-- Comentario Juan Diego: Siempre hay que utilizar rutas relativas:
+<link rel="stylesheet" href="../css/cita_previa.css">
+<link rel="stylesheet" href="C:\Users\Admin\OneDrive - Educantabria\F.P. DAW\LMSGI\TEMA 2\DelOlmo_Merino_Marta_LMSGI02_Tarea\css/cita_previa.css">
+-->
+</head>
+<body>
+
+ <div class="page-wrapper">
+    <header class="site-header">
+      <div class="logo">
+        <a href="../index.html"><img src="../recursos/recursos/img_cabecera.png" alt="Logo MadiFP"></a>
+		<!-- Comentario Juan Diego: Siempre hay que utilizar rutas relativas:
+		<a href="../index.html"><img src=.../recursos/recursos/img_cabecera.png" alt="Logo MadiFP"></a>
+		<a href="index.html"><img src="C:\Users\Admin\OneDrive - Educantabria\F.P. DAW\LMSGI\TEMA 2\DelOlmo_Merino_Marta_LMSGI02_Tarea\recursos\recursos/img_cabecera.png" alt="Logo MadiFP"></a>
+  -->
+      </div>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+		<!-- Comentario Juan Diego: Rutas relativas:
+			<li><a href="../index.html">Inicio</a></li>
+			<li><a href="C:\Users\Admin\OneDrive - Educantabria\F.P. DAW\LMSGI\TEMA 2\DelOlmo_Merino_Marta_LMSGI02_Tarea/index.html">Inicio</a></li>
+		-->
+          <li><a href="exposición.html" class="active">Exposición</a></li>
+          <li><a href="cita_previa.html">Cita Previa</a></li>
+        </ul>
+      </nav>
+    </header>
+
+   <section class="contenido">
+
+        <!-- COLUMNA IZQUIERDA -->
+ <main class="main-content">
+      <div class="content-container">
+        <aside class="left-aside">
+			<img src="../recursos/recursos/cartel_madif.jpg" alt="Entrada del museo" class="aside-img">
+		<!-- Comentario Juan Diego: Rutas relativas:
+		<img src="../recursos/recursos/cartel_madif.jpg" alt="Entrada del museo" class="aside-img">
+		<img src="C:\Users\Admin\OneDrive - Educantabria\F.P. DAW\LMSGI\TEMA 2\DelOlmo_Merino_Marta_LMSGI02_Tarea\recursos\recursos/cartel_madif.jpg" alt="Entrada del museo" class="aside-img">
+		-->
+          <h3>Exposición</h3><br>
+          <p><small>En la planta del departamento de Informática y Comunicaciones</small></p>
+	<br>
+          <p><small>Horario de 9:00 a 13:00 y de 16:00 a 18:00</small></p>
+	<br>
+          <p><small>Visitas individuales y grupales</small></p>
+	<br>
+          <p><small>Entrada gratuita</small></p>
+	<br>
+	  <p><small>Solicitar cita previa</small></p>
+	<br>
+          <h4>Más información:</h4><br>
+          <p><a href="https://www.iesaglinares.com" target="_blank" rel="noopener">
+             <small> IES Augusto González de Linares - Santander</small></a>
+          </p>
+	<br>
+          <p><small>Avda Primero de Mayo, 1</small></p>
+	<br>
+          <p><small>39011 - Santander</small></p>
+	<br>
+          <p><small>Tfno. +34942337411</small></p>
+        </aside>
+
+
+       <!-- COLUMNA DERECHA (FORMULARIO) -->
+      <section class="columna-derecha">
+      <h2>Formulario para solicitar visita a la exposición</h2>
+      <form action="mailto:cita@madif_linares.es" method="post">
+
+<div class="bloque">
+      <fieldset class="bloque">
+       <legend><strong>Datos de contacto</strong></legend>
+
+        <label><strong>Nombre:</strong> 
+	<input type="text" name="nombre" required>
+        </label>
+	<label><strong>Apellidos:</strong> 
+	<input type="text" name="apellidos" required>
+	</label>
+
+	<label><strong>Correo electrónico: </strong>
+	<input type="email" name="email" required>
+	</label>
+
+	<label><strong>Si es el caso, nombre del colegio/instituto: </strong>
+	<input type="text" name="instituto" required>
+	<!-- Comentario Juan Diego: Este "input" no tendría que ser "required" -->
+	</label>
+
+	</fieldset>
+
+       <fieldset class="bloque">
+	<legend><strong>¿Tipo de visita?</strong></legend>
+
+	<div class="fila">
+	<label><input type="radio" name="tipo" value="individual" required> Visita individual</label>
+	<label><input type="radio" name="tipo" value="grupo"> Visita de grupo</label>
+	</div>	
+	</fieldset>
+
+	<fieldset class="bloque">
+	 <legend><strong>¿Cómo conociste nuestro museo?</strong></legend>
+
+<div class="fila">
+	<label><input type="checkbox" name="conocido" value="web"> A través de las redes</label>
+	<label><input type="checkbox" name="conocido" value="amigos"> Por internet</label>
+	<label><input type="checkbox" name="conocido" value="redes"> Por articulo en prensa</label>
+	<label><input type="checkbox" name="conocido" value="redes"> A través de colegio/instituto</label>
+	<!-- Comentario Juan Diego: El atributo "value" de los dos últimos "checkbox" tiene asignado el mismo valor y eso no es correcto. En un grupo de elementos "checkbox" como éste, el atributo "value" permite diferenciar que "check" marca el usuario que utiliza la página en un tratamiento posterior de la misma -->
+</div>	
+	</fieldset>
+
+
+ <textarea name="comentarios" placeholder="Indícanos tus preferencias, número de asistentes e información de su perfil:"></textarea>
+
+<div class="botones">
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Borrar formulario">
+                </div>
+</div>
+</form>
+</section>
+</section>
+ 
+<footer class="site-footer citaprevia-footer">
+      <div class="footer-inner">
+        <p>MadiFP</p>
+      </div>
+    </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,171 @@
+:root{
+  --bg-page: #ff9933;
+  --block-bg: #e6f0ff;
+  --text-color: #000000;
+  --white: #ffffff;
+  --max-width: 1100px;
+  --container-padding: 20px;
+  --nav-font-size: 22px;
+}
+
+/* Reset sencillo */
+*{ box-sizing: border-box; margin: 0; padding: 0; }
+html,body{ height:100%; }
+body{
+  font-family: Arial, sans-serif;
+  background: #ff9933;
+  color: #000000;
+ 
+}
+
+/* Centrado general */
+.page-wrapper{
+  max-width: 80%;
+  margin: 18px auto;
+  overflow: hidden;
+  background: #ff9933;
+}
+
+/* CABECERA */
+.site-header{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+  padding: 20px;
+  background: #ff9933;
+}
+
+
+/* logo */
+.logo img{
+  width: 110px;
+  height: auto;
+  display: block;
+}
+
+/* NAVEGACION */
+.main-nav ul{
+padding-top: 40px;
+  margin-top: 10px;  
+  list-style: none;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+.main-nav a{
+  margin: 0 40px;
+  font-size: 24px;
+  text-decoration: underline;  
+  font-weight: bold;
+  color: white;
+}
+.main-nav a:hover,
+.main-nav a:focus{
+  opacity: 0.95;
+}
+
+
+/* Indicar visual activo */
+.main-nav a.active{
+  text-decoration: underline;
+}
+
+/* MAIN CONTENT */
+.main-content{
+  padding: 10px;
+}
+
+/* CONTENIDO PRINCIPAL (dos columnas) */
+.content-container{
+  display: grid;
+  grid-template-columns: 460px 3fr; 
+  gap: 20px;
+  padding: 0;
+}
+
+/* ASIDE IZQUIERDO */
+.left-aside{
+  padding: 18px;
+  background:  #e6f0ff;
+}
+.left-aside .aside-img{
+  display:block;
+  max-width: 80%;
+  margin: 0 auto 16px auto;
+}
+
+/* COLUMNA DERECHA (formulario) */
+.columna-derecha {
+    background-color: #e6f0ff;
+    text-align: left;
+}
+
+.columna-derecha h2 {
+    text-align: center;
+    margin-top: 60px;
+}
+
+/* Fieldsets */
+.bloque {
+    border: 2px solid #c3c9d6;
+    background-color: #e6f0ff;
+    padding: 15px;
+    margin-bottom: 10px;
+
+}
+
+.bloque label {
+    display: block;
+    margin: 10px 0;
+}
+
+.fila {
+    display: flex;
+    gap: 20px; 
+    align-items: center;
+    flex-wrap: wrap; 
+}
+
+.fila label {
+    margin: 0 5px 0 0;
+
+}
+
+.fila input[type="text"],
+.fila input[type="email"] {
+    width: 150px; 
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 350px;
+    padding: 5px;
+}
+
+/* Textarea */
+textarea {
+    width: 98%;
+    height: 100px;
+    padding: 10px;
+    resize: none;
+    margin-bottom: 20px;
+}
+
+/* Botones */
+.botones input {
+    padding: 6px 15px;
+    margin-right: 15px;
+}
+
+/* Footer */
+footer {
+    margin-top: 24px;
+    padding: 18px;
+    color: white;
+    text-align: center;
+    border-top: 6px solid rgba(255,255,255,0.15);
+}
+.site-footer .footer-inner p{
+  font-weight: 700;
+}
